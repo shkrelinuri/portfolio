@@ -161,6 +161,7 @@ document.querySelectorAll("[data-project]").forEach((card) => {
     dialogType.textContent = project.type;
     dialogTitle.textContent = project.title;
     dialogDescription.textContent = project.description;
+    document.querySelector("#dialog-source").href = card.querySelector(".project-source").href;
     dialogTags.replaceChildren(...project.tags.map((tag) => {
       const chip = document.createElement("span");
       chip.textContent = tag;
