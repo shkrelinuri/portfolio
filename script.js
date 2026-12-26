@@ -1,16 +1,6 @@
 const CONTACT_EMAIL = "nurishkreli5@gmail.com";
 
 const projectDetails = {
-  music: {
-    type: "WEB APP · MUSIC",
-    title: "Music Player",
-    description: "A browser-based music library with a home view, searchable listening collection, favorites, playlists, and a persistent player. Built as a hands-on exploration of interface design and interaction details.",
-    tags: ["HTML / CSS", "JAVASCRIPT", "RESPONSIVE UI"],
-    images: [
-      "projects/music-app/1.webp",
-      "projects/music-app/2.webp"
-    ],
-  },
   store: {
     type: "ECOMMERCE · FULL STACK",
     title: "Online Store",

@@ -6,7 +6,6 @@ Personal website of Nuri Shkreli, backend and web developer in Tirana, Albania.
 
 ## Projects shown
 
-- [Music App](https://github.com/shkrelinuri/music-app)
 - [Online Store](https://github.com/shkrelinuri/Online-store)
 - [Resume Score](https://github.com/shkrelinuri/resume-score-app)
 - [Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)

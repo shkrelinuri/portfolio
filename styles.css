@@ -297,6 +297,6 @@ h1, h2, h3, p { margin-top: 0; }
   .about-mark { right: 0; }
 }
 .project-source, .dialog-source { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; color: var(--acid); font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
-.project-source { margin-top: 6px; }
+.project-source { margin: 6px 22px 0 0; }
 .project-source:hover, .dialog-source:hover { color: var(--paper); }
 .dialog-source { margin-right: 24px; }
