@@ -7,8 +7,8 @@ const projectDetails = {
     description: "A browser-based music library with a home view, searchable listening collection, favorites, playlists, and a persistent player. Built as a hands-on exploration of interface design and interaction details.",
     tags: ["HTML / CSS", "JAVASCRIPT", "RESPONSIVE UI"],
     images: [
-      "projects/music-app/1.png",
-      "projects/music-app/2.png"
+      "projects/music-app/1.webp",
+      "projects/music-app/2.webp"
     ],
   },
   store: {
@@ -17,11 +17,11 @@ const projectDetails = {
     description: "A full-stack commerce project with a dedicated React client and Node.js server. The work brings the storefront and its supporting application logic together as one product experience.",
     tags: ["REACT", "NODE.JS", "FULL STACK"],
     images: [
-      "projects/online-store/1.png",
-      "projects/online-store/2.png",
-      "projects/online-store/3.png",
-      "projects/online-store/4.png",
-      "projects/online-store/5.png"
+      "projects/online-store/1.webp",
+      "projects/online-store/2.webp",
+      "projects/online-store/3.webp",
+      "projects/online-store/4.webp",
+      "projects/online-store/5.webp"
     ],
   },
   resume: {
@@ -30,9 +30,9 @@ const projectDetails = {
     description: "A resume review product built with Next.js. It gives job seekers a focused way to submit a resume and get feedback designed to help them improve their next application.",
     tags: ["NEXT.JS", "REACT", "DOCUMENT WORKFLOW"],
     images: [
-      "projects/hireability/1.png",
-      "projects/hireability/2.png",
-      "projects/hireability/3.png"
+      "projects/hireability/1.webp",
+      "projects/hireability/2.webp",
+      "projects/hireability/3.webp"
     ],
   },
   chess: {
@@ -41,9 +41,9 @@ const projectDetails = {
     description: "A Next.js chess assessment with email sign-in, varied tactical puzzles, instant qualitative results, and an optional paid full breakdown. The interactive board and puzzle experience are powered by chess.js.",
     tags: ["NEXT.JS", "SUPABASE", "CHESS.JS"],
     images: [
-      "projects/chess-estimator/1.png",
-      "projects/chess-estimator/2.png",
-      "projects/chess-estimator/3.png"
+      "projects/chess-estimator/1.webp",
+      "projects/chess-estimator/2.webp",
+      "projects/chess-estimator/3.webp"
     ],
   },
   mog: {
@@ -52,10 +52,10 @@ const projectDetails = {
     description: "A web-first portrait-analysis app built with React, Vite, and Capacitor. It combines account access, explicit photo consent, private uploads, and an AI-generated feedback report in a mobile-ready experience.",
     tags: ["REACT", "CAPACITOR", "AI INTEGRATION"],
     images: [
-      "projects/facescore/1.png",
-      "projects/facescore/2.png",
-      "projects/facescore/3.png",
-      "projects/facescore/4.png"
+      "projects/facescore/1.webp",
+      "projects/facescore/2.webp",
+      "projects/facescore/3.webp",
+      "projects/facescore/4.webp"
     ],
   },
   endgame: {
@@ -64,10 +64,10 @@ const projectDetails = {
     description: "A chess app for local Stockfish games or live opponents, with online time controls, server-authoritative clocks and move validation, and optional sign-in for account-backed features. The project also supports static web export and Capacitor packaging.",
     tags: ["NEXT.JS", "SOCKET.IO", "STOCKFISH 19"],
     images: [
-      "projects/chess-game/1.png",
-      "projects/chess-game/2.png",
-      "projects/chess-game/3.png",
-      "projects/chess-game/4.png"
+      "projects/chess-game/1.webp",
+      "projects/chess-game/2.webp",
+      "projects/chess-game/3.webp",
+      "projects/chess-game/4.webp"
     ],
   },
   proxy: {
@@ -76,10 +76,10 @@ const projectDetails = {
     description: "A proxy-provider platform with customer and admin dashboards, subscription billing, Redis-metered usage, and 3proxy/Squid integrations. Authentication, usage reporting, and abuse controls are built into the backend and gateway flow.",
     tags: ["REACT", "NODE.JS", "REDIS · STRIPE"],
     images: [
-      "projects/proxy-provider/1.png",
-      "projects/proxy-provider/2.png",
-      "projects/proxy-provider/3.png",
-      "projects/proxy-provider/4.png"
+      "projects/proxy-provider/1.webp",
+      "projects/proxy-provider/2.webp",
+      "projects/proxy-provider/3.webp",
+      "projects/proxy-provider/4.webp"
     ],
   },
   murlan: {
@@ -339,4 +339,4 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     });
   }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
   revealTargets.forEach((target) => observer.observe(target));
-}
+}
