@@ -39,7 +39,7 @@ const projectDetails = {
   face: {
     type: "COMPUTER VISION · RUNS IN THE BROWSER",
     title: "FaceScore",
-    description: "A portrait checker built with React and TypeScript. A face model runs inside the browser and finds 478 points, then six checks score the light, sharpness, framing, head position, eyes and detail. It compares up to six photos, picks the best one, and never uploads them.",
+    description: "A face measuring app built with React and TypeScript. A face model in the browser finds the points on the front photo, and the user places 13 points on the side photo. It works out 22 proportions and angles, compares them with averages from published studies, and gives a harmony score and an overall score. Photos are never uploaded.",
     tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
