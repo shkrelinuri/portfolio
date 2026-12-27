@@ -4,8 +4,8 @@ const projectDetails = {
   store: {
     type: "ECOMMERCE · FULL STACK",
     title: "Online Store",
-    description: "A full-stack commerce project with a dedicated React client and Node.js server. The work brings the storefront and its supporting application logic together as one product experience.",
-    tags: ["REACT", "NODE.JS", "FULL STACK"],
+    description: "A clothing shop with stock for each colour and size, checkout, accounts, order tracking and an owner side for products and orders. Two people can't buy the same last piece, and unpaid orders give their stock back. The live demo runs the same shop rules as the server, inside the browser.",
+    tags: ["REACT", "EXPRESS", "MONGODB", "STRIPE"],
     images: [
       "projects/online-store/1.webp",
       "projects/online-store/2.webp",
