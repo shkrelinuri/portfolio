@@ -39,7 +39,7 @@ const projectDetails = {
   face: {
     type: "COMPUTER VISION · RUNS IN THE BROWSER",
     title: "FaceScore",
-    description: "A face measuring app built with React and TypeScript. Three models in the browser find the face, hairline and neck on the front photo, and a custom outline reader finds the profile on the side photo. It works out 74 proportions and angles of the face and skull, scores 51 of them against published studies, and shows what lifts and what lowers the score. Photos are never uploaded.",
+    description: "A face measuring app built with React and TypeScript. Three models in the browser find the face, hairline and neck on the front photo, and a custom outline reader finds the profile on the side photo. It works out 74 proportions and angles of the face and skull, scores 52 of them against published studies, and shows what lifts and what lowers the score. Photos are never uploaded.",
     tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
