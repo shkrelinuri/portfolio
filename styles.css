@@ -86,7 +86,7 @@ h1, h2, h3, p { margin-top: 0; }
 .project-count-badge::before { content: "●"; color: var(--acid); font-size: 8px; }
 .project-visual::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.06) 0%, rgba(0,0,0,0.45) 100%); pointer-events: none; transition: opacity .3s ease; }
 .project-card:hover .project-visual::after { opacity: .2; }
-.project-music .project-visual { background: #1c2725; }.project-store .project-visual { background: #2a2822; }.project-resume .project-visual { background: #222725; }.project-chess .project-visual { background: #28231e; }.project-mog .project-visual { background: #262124; }.project-endgame .project-visual { background: #202720; }.project-proxy .project-visual { background: #1e292a; }.project-murlan .project-visual { background: #302821; }
+.project-music .project-visual { background: #1c2725; }.project-store .project-visual { background: #2a2822; }.project-resume .project-visual { background: #222725; }.project-chess .project-visual { background: #28231e; }.project-face .project-visual { background: #262124; }.project-endgame .project-visual { background: #202720; }.project-proxy .project-visual { background: #1e292a; }.project-murlan .project-visual { background: #302821; }
 .visual-index { position: absolute; left: 16px; bottom: 14px; color: rgba(239, 238, 231, .85); font-size: 8px; z-index: 3; text-shadow: 0 1px 4px rgba(0,0,0,.7); }
 .project-info { display: flex; align-items: center; justify-content: space-between; margin-top: 21px; }
 .project-type { color: #97998f; font-size: 8px; margin: 0 0 8px; }

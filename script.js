@@ -36,16 +36,15 @@ const projectDetails = {
       "projects/chess-estimator/3.webp"
     ],
   },
-  mog: {
-    type: "AI PRODUCT · MOBILE READY",
-    title: "Facial Analysis Software",
-    description: "A web-first portrait-analysis app built with React, Vite, and Capacitor. It combines account access, explicit photo consent, private uploads, and an AI-generated feedback report in a mobile-ready experience.",
-    tags: ["REACT", "CAPACITOR", "AI INTEGRATION"],
+  face: {
+    type: "COMPUTER VISION · RUNS IN THE BROWSER",
+    title: "FaceScore",
+    description: "A portrait checker built with React and TypeScript. A face model runs inside the browser and finds 478 points, then six checks score the light, sharpness, framing, head position, eyes and detail. It compares up to six photos, picks the best one, and never uploads them.",
+    tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
       "projects/facescore/2.webp",
-      "projects/facescore/3.webp",
-      "projects/facescore/4.webp"
+      "projects/facescore/3.webp"
     ],
   },
   endgame: {
@@ -329,4 +328,4 @@ if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-mot
     });
   }, { threshold: 0.08, rootMargin: "0px 0px -40px 0px" });
   revealTargets.forEach((target) => observer.observe(target));
-}
+}
