@@ -4,7 +4,7 @@ const projectDetails = {
   store: {
     type: "ECOMMERCE · FULL STACK",
     title: "Online Store",
-    description: "A clothing shop that works from both sides. Customers filter, order and follow their delivery. The owner packs orders, edits products and watches the stock. Stock is counted for each colour in each size, and two people can't buy the same last piece. The live demo runs the same shop rules as the server, inside the browser.",
+    description: "A clothing shop that works from both sides. Customers filter 26 products, shop from a lookbook, use a discount code and follow their delivery. The owner packs orders, edits products and watches the stock. Stock is counted for each colour in each size, and two people can't buy the same last piece. The live demo runs the same shop rules as the server, inside the browser.",
     tags: ["REACT", "EXPRESS", "MONGODB", "STRIPE"],
     images: [
       "projects/online-store/1.webp",
