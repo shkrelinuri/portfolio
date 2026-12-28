@@ -22,7 +22,9 @@ const projectDetails = {
     images: [
       "projects/hireability/1.webp",
       "projects/hireability/2.webp",
-      "projects/hireability/3.webp"
+      "projects/hireability/3.webp",
+      "projects/hireability/4.webp",
+      "projects/hireability/5.webp"
     ],
   },
   chess: {
