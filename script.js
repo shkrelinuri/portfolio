@@ -39,7 +39,7 @@ const projectDetails = {
   face: {
     type: "COMPUTER VISION · RUNS IN THE BROWSER",
     title: "FaceScore",
-    description: "Takes 74 measurements of a face and skull from one front and one side photo, compares 52 of them with published studies and explains every number. Photos are analysed on the person's own device. The app corrects a tilted head and the stretch of a close selfie, and says openly which values it can't score. Signed-in people can save full reports in a private account.",
+    description: "Takes 77 measurements of a face and skull from one front and one side photo, compares 52 of them with published studies and explains every number. Photos are analysed on the person's own device. The app corrects a tilted head and the stretch of a close selfie, and says openly which values it can't score. Signed-in people can save full reports in a private account.",
     tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
