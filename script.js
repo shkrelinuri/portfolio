@@ -15,10 +15,10 @@ const projectDetails = {
     ],
   },
   resume: {
-    type: "AI TOOL · CAREER",
+    type: "CAREER TOOL · RUNS IN THE BROWSER",
     title: "Resume Score",
-    description: "Upload a resume as a PDF and get a score with a short assessment. A license key, checked on the server, unlocks the detailed suggestions. Built with Next.js, with the scoring done by a language model.",
-    tags: ["NEXT.JS", "REACT", "DOCUMENT WORKFLOW"],
+    description: "Upload a resume as a PDF or Word file and get a score out of 100, with what to fix first. Paste a job description to see which skills are missing. The score comes from fixed rules, so every point is explained and the same resume always gets the same score. The live demo reads the file in your browser and never uploads it. A version with a server can sell the full report with license keys.",
+    tags: ["NEXT.JS", "REACT", "PDF.JS"],
     images: [
       "projects/hireability/1.webp",
       "projects/hireability/2.webp",
