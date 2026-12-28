@@ -4,7 +4,7 @@ const projectDetails = {
   store: {
     type: "ECOMMERCE · FULL STACK",
     title: "Online Store",
-    description: "A clothing shop with stock for each colour and size, checkout, accounts, order tracking and an owner side for products and orders. Two people can't buy the same last piece, and unpaid orders give their stock back. The live demo runs the same shop rules as the server, inside the browser.",
+    description: "A clothing shop that works from both sides. Customers filter, order and follow their delivery. The owner packs orders, edits products and watches the stock. Stock is counted for each colour in each size, and two people can't buy the same last piece. The live demo runs the same shop rules as the server, inside the browser.",
     tags: ["REACT", "EXPRESS", "MONGODB", "STRIPE"],
     images: [
       "projects/online-store/1.webp",
@@ -17,7 +17,7 @@ const projectDetails = {
   resume: {
     type: "AI TOOL · CAREER",
     title: "Resume Score",
-    description: "A resume review product built with Next.js. It gives job seekers a focused way to submit a resume and get feedback designed to help them improve their next application.",
+    description: "Upload a resume as a PDF and get a score with a short assessment. A license key, checked on the server, unlocks the detailed suggestions. Built with Next.js, with the scoring done by a language model.",
     tags: ["NEXT.JS", "REACT", "DOCUMENT WORKFLOW"],
     images: [
       "projects/hireability/1.webp",
@@ -28,7 +28,7 @@ const projectDetails = {
   chess: {
     type: "INTERACTIVE APP · CHESS",
     title: "Chess Talent Estimator",
-    description: "A Next.js chess assessment with email sign-in, varied tactical puzzles, instant qualitative results, and an optional paid full breakdown. The interactive board and puzzle experience are powered by chess.js.",
+    description: "Ten checkmate puzzles, then an estimated rating band and a breakdown of what you solved. The full version is a small product with accounts and a paid breakdown, unlocked by a license key that the server checks.",
     tags: ["NEXT.JS", "SUPABASE", "CHESS.JS"],
     images: [
       "projects/chess-estimator/1.webp",
@@ -39,7 +39,7 @@ const projectDetails = {
   face: {
     type: "COMPUTER VISION · RUNS IN THE BROWSER",
     title: "FaceScore",
-    description: "A face measuring app built with React and TypeScript. Three models in the browser find the face, hairline and neck on the front photo, and a custom outline reader finds the profile on the side photo. It works out 74 proportions and angles of the face and skull, compares 52 of them with published studies, and turns them into four pillars and one score. People can sign in to save full reports in a private Supabase account.",
+    description: "Takes 74 measurements of a face and skull from one front and one side photo, compares 52 of them with published studies and explains every number. Photos are analysed on the person's own device. The app corrects a tilted head and the stretch of a close selfie, and says openly which values it can't score. Signed-in people can save full reports in a private account.",
     tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
@@ -50,7 +50,7 @@ const projectDetails = {
   endgame: {
     type: "MULTIPLAYER GAME · CROSS-PLATFORM",
     title: "Endgame Chess",
-    description: "A chess app for local Stockfish games or live opponents, with online time controls, server-authoritative clocks and move validation, and optional sign-in for account-backed features. The project also supports static web export and Capacitor packaging.",
+    description: "Play chess against Stockfish at three strengths, or against a live opponent. In online games the server checks every move and runs both clocks, so a changed browser can't cheat. The engine runs in a background thread, and the same code builds for the web, iOS and Android.",
     tags: ["NEXT.JS", "SOCKET.IO", "STOCKFISH 19"],
     images: [
       "projects/chess-game/1.webp",
@@ -62,7 +62,7 @@ const projectDetails = {
   proxy: {
     type: "FULL STACK PLATFORM · INFRASTRUCTURE",
     title: "Proxy Provider Platform",
-    description: "A proxy-provider platform with customer and admin dashboards, subscription billing, Redis-metered usage, and 3proxy/Squid integrations. Authentication, usage reporting, and abuse controls are built into the backend and gateway flow.",
+    description: "A platform for selling proxy access, with a customer dashboard, an admin panel and Stripe subscriptions. Usage and limits are counted in Redis, and the proxy servers check every customer and destination with the backend. Everything starts with one Docker command.",
     tags: ["REACT", "NODE.JS", "REDIS · STRIPE"],
     images: [
       "projects/proxy-provider/1.webp",
@@ -74,7 +74,7 @@ const projectDetails = {
   murlan: {
     type: "IN PROGRESS · MULTIPLAYER CARD GAME",
     title: "Murlan Pro",
-    description: "An early cross-platform multiplayer card game inspired by Albanian Murlan rules. The current project has a Flutter app shell and a Node.js/Socket.IO backend scaffold, with game validation intended to remain server-authoritative.",
+    description: "The Albanian card game Murlan as an online multiplayer game, at an early stage. There is a Flutter app shell and a Node.js server with Socket.IO, where the server is meant to check every move.",
     tags: ["FLUTTER", "NODE.JS", "SOCKET.IO"],
     images: [],
   },
