@@ -24,8 +24,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=2" />
+    <script src="script.js?v=2" defer></script>
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -86,6 +86,7 @@
               <p class="hero-intro">I'm Nuri Shkreli, an independent developer turning good ideas into thoughtful websites and useful apps.</p>
               <a class="round-link" href="#work" aria-label="Explore selected work"><span>↓</span></a>
             </div>
+            <div class="hero-actions"><a class="button-main" href="#work">See my work</a><a class="button-ghost" href="#contact">Start a project</a></div>
           </div>
           <div class="hero-art" aria-label="A preview of a digital product interface">
             <div class="art-top mono"><span>NS / FIELD NOTES</span><span>PRODUCT 001</span></div>
@@ -98,121 +99,152 @@
             <span class="art-cross cross-two" aria-hidden="true">+</span>
           </div>
         </div>
-        <div class="hero-footer mono"><span>SCROLL TO EXPLORE</span><span>AVAILABLE FOR SELECT PROJECTS <i class="availability-dot"></i></span></div>
+        <div class="hero-footer mono"><span>17 PROJECTS · 9 LIVE TO TRY</span><span>AVAILABLE FOR SELECT PROJECTS <i class="availability-dot"></i></span></div>
       </section>
 
       <section class="work section-wrap" id="work" aria-labelledby="work-title">
         <div class="section-heading">
           <div><p class="eyebrow mono">01 / SELECTED WORK</p><h2 id="work-title">Different problems.<br /><span>Thoughtful builds.</span></h2></div>
-          <p class="section-note">A selection of products I've designed and developed, from first sketch to final detail.</p>
+          <p class="section-note">17 projects I've designed and built. Nine are live, so you can open them and try them yourself.</p>
         </div>
-        <div class="project-grid">
-          <article class="project-card project-store" data-project="store">
-            <button class="project-open" type="button" aria-label="Read about Online Store">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/online-store/1.webp" alt="Online Store screenshot" loading="lazy" />
-                <span class="project-count-badge mono">5 IMAGES</span>
-                <span class="visual-index mono">PROJECT 01</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">ECOMMERCE · FULL STACK</p><h3>Online Store</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">A clothing shop with stock by size, checkout, accounts and an owner side for products and orders.</p>
-              <div class="tag-row"><span>REACT</span><span>EXPRESS</span><span>MONGODB</span></div>
-            </button>
-            <a class="project-source" href="https://shkrelinuri.github.io/store/" target="_blank" rel="noopener">Open the shop <span aria-hidden="true">↗</span></a>
-            <a class="project-source" href="https://github.com/shkrelinuri/Online-store" target="_blank" rel="noopener">Online Store code on GitHub <span aria-hidden="true">↗</span></a>
+        <div class="work-block">
+          <div class="work-group"><h3>Best projects</h3><p>The three that show the most of what I can do.</p></div>
+          <article class="feature-card" data-project="face">
+            <div class="feature-media">
+              <button class="project-open" type="button" aria-label="Open FaceScore screenshots"><div class="project-visual"><img class="project-cover-img" src="projects/facescore/1.webp" alt="FaceScore main screen" /><span class="project-count-badge mono">4 IMAGES</span></div></button>
+              <div class="feature-thumbs"><button class="feature-thumb" type="button" data-image="1" aria-label="FaceScore, screenshot 2"><img src="projects/facescore/2.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="2" aria-label="FaceScore, screenshot 3"><img src="projects/facescore/3.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="3" aria-label="FaceScore, screenshot 4"><img src="projects/facescore/4.webp" alt="" loading="lazy" /></button></div>
+            </div>
+            <div class="feature-copy">
+              <p class="mono project-type">COMPUTER VISION · RUNS IN THE BROWSER</p>
+              <h4>FaceScore</h4>
+              <p class="project-summary">Takes a front and a side photo, measures the face and skull, and explains the score behind every number.</p>
+              <ul class="feature-points"><li>98 measurements, compared with the averages of real faces</li><li>Trained a small network to read side-view photos</li><li>Photos stay on the device unless you save them</li></ul>
+              <div class="tag-row"><span>REACT</span><span>TYPESCRIPT</span><span>MEDIAPIPE</span></div>
+              <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri.github.io/facescore/" target="_blank" rel="noopener">Try FaceScore <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/face-analysis" target="_blank" rel="noopener" aria-label="FaceScore code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+            </div>
           </article>
-
-          <article class="project-card project-resume" data-project="resume">
+          <article class="feature-card" data-project="store">
+            <div class="feature-media">
+              <button class="project-open" type="button" aria-label="Open Online Store screenshots"><div class="project-visual"><img class="project-cover-img" src="projects/online-store/1.webp" alt="Online Store main screen" /><span class="project-count-badge mono">5 IMAGES</span></div></button>
+              <div class="feature-thumbs"><button class="feature-thumb" type="button" data-image="1" aria-label="Online Store, screenshot 2"><img src="projects/online-store/2.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="2" aria-label="Online Store, screenshot 3"><img src="projects/online-store/3.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="3" aria-label="Online Store, screenshot 4"><img src="projects/online-store/4.webp" alt="" loading="lazy" /></button></div>
+            </div>
+            <div class="feature-copy">
+              <p class="mono project-type">ECOMMERCE · FULL STACK</p>
+              <h4>Online Store</h4>
+              <p class="project-summary">A clothing shop that works from both sides: customers buy, and the owner runs stock and orders.</p>
+              <ul class="feature-points"><li>Stock counted for each colour in each size</li><li>Two people can’t buy the same last piece</li><li>Checkout, discount codes and delivery tracking</li></ul>
+              <div class="tag-row"><span>REACT</span><span>EXPRESS</span><span>MONGODB</span><span>STRIPE</span></div>
+              <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri.github.io/store/" target="_blank" rel="noopener">Open the shop <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/Online-store" target="_blank" rel="noopener" aria-label="Online Store code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="feature-card" data-project="endgame">
+            <div class="feature-media">
+              <button class="project-open" type="button" aria-label="Open Endgame Chess screenshots"><div class="project-visual"><img class="project-cover-img" src="projects/chess-game/1.webp" alt="Endgame Chess main screen" /><span class="project-count-badge mono">4 IMAGES</span></div></button>
+              <div class="feature-thumbs"><button class="feature-thumb" type="button" data-image="1" aria-label="Endgame Chess, screenshot 2"><img src="projects/chess-game/2.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="2" aria-label="Endgame Chess, screenshot 3"><img src="projects/chess-game/3.webp" alt="" loading="lazy" /></button><button class="feature-thumb" type="button" data-image="3" aria-label="Endgame Chess, screenshot 4"><img src="projects/chess-game/4.webp" alt="" loading="lazy" /></button></div>
+            </div>
+            <div class="feature-copy">
+              <p class="mono project-type">MULTIPLAYER GAME · CROSS-PLATFORM</p>
+              <h4>Endgame Chess</h4>
+              <p class="project-summary">Play Stockfish at three strengths, or a live opponent in the full version. The demo is you against the computer.</p>
+              <ul class="feature-points"><li>The server checks every move and runs both clocks</li><li>The engine runs in the background, so the board stays smooth</li><li>One codebase for web, iOS and Android</li></ul>
+              <div class="tag-row"><span>NEXT.JS</span><span>SOCKET.IO</span><span>STOCKFISH 19</span></div>
+              <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri.github.io/chess/" target="_blank" rel="noopener">Play chess <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/Chess-game" target="_blank" rel="noopener" aria-label="Endgame Chess code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="work-block">
+          <div class="work-group"><h3>Websites &amp; web tools</h3><p>Sites for clinics and our agency, plus a resume checker.</p></div>
+          <div class="project-grid">
+          <article class="project-card" data-project="blerdent">
+            <button class="project-open" type="button" aria-label="Read about Blerdent">
+              <div class="project-visual"><img class="project-cover-img" src="projects/blerdent/1.webp" alt="Blerdent screenshot" loading="lazy" /><span class="project-count-badge mono">3 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">CONCEPT SITE · DENTAL CLINIC</p><h4>Blerdent</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">Open a treatment and an animated tooth shows what happens. Booking writes the WhatsApp message for the patient.</p>
+              <div class="tag-row"><span>JAVASCRIPT</span><span>SVG ANIMATION</span><span>3 LANGUAGES</span></div>
+            </button>
+            <div class="project-links"><a class="project-source is-live" href="https://blerdent-website.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/blerdent-website" target="_blank" rel="noopener" aria-label="Blerdent code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card" data-project="resume">
             <button class="project-open" type="button" aria-label="Read about Resume Score">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/hireability/1.webp" alt="Resume Score screenshot" loading="lazy" />
-                <span class="project-count-badge mono">5 IMAGES</span>
-                <span class="visual-index mono">PROJECT 02</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">CAREER TOOL · DOCUMENTS</p><h3>Resume Score</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <div class="project-visual"><img class="project-cover-img" src="projects/hireability/1.webp" alt="Resume Score screenshot" loading="lazy" /><span class="project-count-badge mono">5 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">CAREER TOOL · RUNS IN THE BROWSER</p><h4>Resume Score</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
               <p class="project-summary">Scores a PDF or Word resume, compares it with the job and says what to fix first.</p>
               <div class="tag-row"><span>NEXT.JS</span><span>REACT</span><span>PDF.JS</span></div>
             </button>
-            <a class="project-source" href="https://shkrelinuri.github.io/resume-score/" target="_blank" rel="noopener">Score a resume <span aria-hidden="true">↗</span></a>
-            <a class="project-source" href="https://github.com/shkrelinuri/resume-score-app" target="_blank" rel="noopener">Resume Score code on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri.github.io/resume-score/" target="_blank" rel="noopener">Score a resume <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/resume-score-app" target="_blank" rel="noopener" aria-label="Resume Score code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
           </article>
-
-          <article class="project-card project-chess" data-project="chess">
+          <article class="project-card" data-project="atomic">
+            <button class="project-open" type="button" aria-label="Read about Atomic Marketing">
+              <div class="project-visual"><img class="project-cover-img" src="projects/atomic-marketing/1.webp" alt="Atomic Marketing screenshot" loading="lazy" /><span class="project-count-badge mono">4 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">AGENCY SITE · LIVE</p><h4>Atomic Marketing</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">The website of our web design agency, with a project gallery, pricing, contact form and light and dark themes.</p>
+              <div class="tag-row"><span>REACT</span><span>TAILWIND CSS</span><span>FRAMER MOTION</span></div>
+            </button>
+            <div class="project-links"><a class="project-source is-live" href="https://atomic-marketing.vercel.app" target="_blank" rel="noopener">Visit the site <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/atomic-marketing" target="_blank" rel="noopener" aria-label="Atomic Marketing code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card" data-project="dental">
+            <button class="project-open" type="button" aria-label="Read about Dental Clinic Template">
+              <div class="project-visual"><img class="project-cover-img" src="projects/dental-template/1.webp" alt="Dental Clinic Template screenshot" loading="lazy" /><span class="project-count-badge mono">3 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">WEBSITE TEMPLATE · DENTAL</p><h4>Dental Clinic Template</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">A full clinic website with service pages, pricing, team and a search across every page, ready to customise.</p>
+              <div class="tag-row"><span>HTML / CSS</span><span>JAVASCRIPT</span><span>3 LANGUAGES</span></div>
+            </button>
+            <div class="project-links"><a class="project-source is-code" href="https://github.com/shkrelinuri/dental-clinic-presentation" target="_blank" rel="noopener" aria-label="Dental Clinic Template code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+          </article>
+          </div>
+        </div>
+        <div class="work-block">
+          <div class="work-group"><h3>Apps &amp; platforms</h3><p>Tools and products with real logic behind them.</p></div>
+          <div class="project-grid">
+          <article class="project-card" data-project="proxy">
+            <button class="project-open" type="button" aria-label="Read about Proxy Provider Platform">
+              <div class="project-visual"><img class="project-cover-img" src="projects/proxy-provider/1.webp" alt="Proxy Provider Platform screenshot" loading="lazy" /><span class="project-count-badge mono">4 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">FULL STACK PLATFORM · INFRASTRUCTURE</p><h4>Proxy Provider Platform</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">Customer and admin dashboards with subscription billing, metered usage and proxy gateways.</p>
+              <div class="tag-row"><span>REACT</span><span>NODE.JS</span><span>REDIS</span><span>STRIPE</span></div>
+            </button>
+            <div class="project-links"><a class="project-source is-code" href="https://github.com/shkrelinuri/proxy-provider" target="_blank" rel="noopener" aria-label="Proxy Provider Platform code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card" data-project="jarvis">
+            <button class="project-open" type="button" aria-label="Read about Jarvis">
+              <div class="project-visual"><img class="project-cover-img" src="projects/jarvis/1.webp" alt="Jarvis screenshot" loading="lazy" /><span class="project-count-badge mono">1 IMAGE</span></div>
+              <div class="project-info"><div><p class="mono project-type">AI ASSISTANT · RUNS ON YOUR LAPTOP</p><h4>Jarvis</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">A private AI assistant that runs a language model on your own computer and opens Windows apps by text or voice.</p>
+              <div class="tag-row"><span>NODE.JS</span><span>EXPRESS</span><span>OLLAMA</span></div>
+            </button>
+            <div class="project-links"><a class="project-source is-code" href="https://github.com/shkrelinuri/Jarvis" target="_blank" rel="noopener" aria-label="Jarvis code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card" data-project="chess">
             <button class="project-open" type="button" aria-label="Read about Chess Talent Estimator">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/chess-estimator/1.webp" alt="Chess Talent Estimator screenshot" loading="lazy" />
-                <span class="project-count-badge mono">3 IMAGES</span>
-                <span class="visual-index mono">PROJECT 03</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">INTERACTIVE APP · CHESS</p><h3>Chess Talent Estimator</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">A puzzle-led chess assessment with account access, instant results, and an optional deeper breakdown.</p>
+              <div class="project-visual"><img class="project-cover-img" src="projects/chess-estimator/1.webp" alt="Chess Talent Estimator screenshot" loading="lazy" /><span class="project-count-badge mono">3 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">INTERACTIVE APP · CHESS</p><h4>Chess Talent Estimator</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">Ten checkmate puzzles, then an estimated rating and a breakdown of what you solved.</p>
               <div class="tag-row"><span>NEXT.JS</span><span>SUPABASE</span><span>CHESS.JS</span></div>
             </button>
-            <a class="project-source" href="https://shkrelinuri.github.io/chess-quiz/" target="_blank" rel="noopener">Play the quiz <span aria-hidden="true">↗</span></a>
-            <a class="project-source" href="https://github.com/shkrelinuri/chess-talent-estimator" target="_blank" rel="noopener">Chess Talent Estimator code on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri.github.io/chess-quiz/" target="_blank" rel="noopener">Play the quiz <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/chess-talent-estimator" target="_blank" rel="noopener" aria-label="Chess Talent Estimator code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
           </article>
-
-          <article class="project-card project-face" data-project="face">
-            <button class="project-open" type="button" aria-label="Read about FaceScore">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/facescore/1.webp" alt="FaceScore screenshot" loading="lazy" />
-                <span class="project-count-badge mono">3 IMAGES</span>
-                <span class="visual-index mono">PROJECT 04</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">COMPUTER VISION · RUNS IN THE BROWSER</p><h3>FaceScore</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">Takes 98 measurements of the face and skull from a front and a side photo and turns them into a score with four pillars, based on published studies.</p>
-              <div class="tag-row"><span>REACT</span><span>TYPESCRIPT</span><span>MEDIAPIPE</span></div>
+          <article class="project-card" data-project="purity">
+            <button class="project-open" type="button" aria-label="Read about Purity">
+              <div class="project-visual"><img class="project-cover-img" src="projects/purity/1.webp" alt="Purity screenshot" loading="lazy" /><span class="project-count-badge mono">2 IMAGES</span></div>
+              <div class="project-info"><div><p class="mono project-type">WEB APP · INSTALLS ON A PHONE</p><h4>Purity</h4></div><span class="project-arrow" aria-hidden="true">↗</span></div>
+              <p class="project-summary">A private habit app for Muslims, with a streak, a daily check-in and a Quran reader.</p>
+              <div class="tag-row"><span>NEXT.JS</span><span>TYPESCRIPT</span><span>SUPABASE</span></div>
             </button>
-            <a class="project-source" href="https://shkrelinuri.github.io/facescore/" target="_blank" rel="noopener">Try FaceScore <span aria-hidden="true">↗</span></a>
-            <a class="project-source" href="https://github.com/shkrelinuri/face-analysis" target="_blank" rel="noopener">FaceScore code on GitHub <span aria-hidden="true">↗</span></a>
+            <div class="project-links"><a class="project-source is-live" href="https://shkrelinuri-purify.vercel.app" target="_blank" rel="noopener">Open the app <span aria-hidden="true">↗</span></a><a class="project-source is-code" href="https://github.com/shkrelinuri/purify" target="_blank" rel="noopener" aria-label="Purity code on GitHub">View code <span aria-hidden="true">↗</span></a></div>
           </article>
-
-          <article class="project-card project-endgame" data-project="endgame">
-            <button class="project-open" type="button" aria-label="Read about Endgame Chess">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/chess-game/1.webp" alt="Endgame Chess screenshot" loading="lazy" />
-                <span class="project-count-badge mono">4 IMAGES</span>
-                <span class="visual-index mono">PROJECT 05</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">MULTIPLAYER GAME · CROSS-PLATFORM</p><h3>Endgame Chess</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">Play Stockfish or a live opponent, with server-authoritative online moves and clocks.</p>
-              <div class="tag-row"><span>NEXT.JS</span><span>SOCKET.IO</span><span>STOCKFISH 19</span></div>
-            </button>
-            <a class="project-source" href="https://shkrelinuri.github.io/chess/" target="_blank" rel="noopener">Play Endgame Chess <span aria-hidden="true">↗</span></a>
-            <a class="project-source" href="https://github.com/shkrelinuri/Chess-game" target="_blank" rel="noopener">Endgame Chess code on GitHub <span aria-hidden="true">↗</span></a>
-          </article>
-
-          <article class="project-card project-proxy" data-project="proxy">
-            <button class="project-open" type="button" aria-label="Read about Proxy Provider Platform">
-              <div class="project-visual">
-                <img class="project-cover-img" src="projects/proxy-provider/1.webp" alt="Proxy Provider Platform screenshot" loading="lazy" />
-                <span class="project-count-badge mono">4 IMAGES</span>
-                <span class="visual-index mono">PROJECT 06</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">FULL STACK PLATFORM · INFRASTRUCTURE</p><h3>Proxy Provider Platform</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">Customer and admin dashboards with subscription billing, metered usage, and proxy gateway integrations.</p>
-              <div class="tag-row"><span>REACT</span><span>NODE.JS</span><span>REDIS · STRIPE</span></div>
-            </button>
-            <a class="project-source" href="https://github.com/shkrelinuri/proxy-provider" target="_blank" rel="noopener">Proxy Provider Platform code on GitHub <span aria-hidden="true">↗</span></a>
-          </article>
-
-          <article class="project-card project-murlan" data-project="murlan">
-            <button class="project-open" type="button" aria-label="Read about Murlan Pro">
-              <div class="project-visual murlan-visual">
-                <div class="murlan-window">
-                  <div class="murlan-top mono"><span>MURLAN PRO / TABLE 01</span><span>IN DEVELOPMENT</span></div>
-                  <div class="murlan-table"><div class="table-mark">M</div><span class="player-seat seat-top">PLAYER 02 <b>•••</b></span><span class="player-seat seat-left">PLAYER 03 <b>•••</b></span><span class="player-seat seat-right">PLAYER 04 <b>•••</b></span><div class="table-center"><span class="mono">A TABLE FOR FOUR</span><b>Albanian Murlan,<br />together online.</b><span>SERVER-VALIDATED PLAY</span></div><div class="hand-cards"><i>7</i><i>J</i><i class="red-card">Q</i><i>K</i><i class="red-card">A</i></div></div>
-                </div>
-                <span class="visual-index mono">PROJECT 07 · IN PROGRESS</span>
-              </div>
-              <div class="project-info"><div><p class="mono project-type">IN PROGRESS · MULTIPLAYER CARD GAME</p><h3>Murlan Pro</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div>
-              <p class="project-summary">An early cross-platform build inspired by Albanian Murlan rules, with a Flutter app shell and server-authoritative game architecture.</p>
-              <div class="tag-row"><span>FLUTTER</span><span>NODE.JS</span><span>SOCKET.IO</span></div>
-            </button>
-            <a class="project-source" href="https://github.com/shkrelinuri/murlan-pro-max" target="_blank" rel="noopener">Murlan Pro code on GitHub <span aria-hidden="true">↗</span></a>
-          </article>
+          </div>
         </div>
-        <p class="work-footnote mono">PERSONAL BUILDS · SELECTED WITH INTENT</p>
+        <div class="work-block">
+          <div class="work-group"><h3>Side projects</h3><p>Smaller builds and work in progress.</p></div>
+          <ul class="more-list">
+          <li><a class="more-row" href="https://beauty-krijimi.vercel.app" target="_blank" rel="noopener"><b>Beauty Krijimi</b><span>Concept salon site with a hair shade picker and WhatsApp booking.</span><i class="mono">JAVASCRIPT · CANVAS</i><em aria-hidden="true">↗</em></a></li>
+          <li><a class="more-row" href="https://github.com/shkrelinuri/murlan-pro-max" target="_blank" rel="noopener"><b>Murlan Pro</b><span>Online version of the Albanian card game. In progress.</span><i class="mono">FLUTTER · NODE.JS</i><em aria-hidden="true">↗</em></a></li>
+          <li><a class="more-row" href="https://github.com/shkrelinuri/profitness-app" target="_blank" rel="noopener"><b>Lotus Fitness Gym</b><span>Installable gym website for Tirana. In progress.</span><i class="mono">NEXT.JS · PWA</i><em aria-hidden="true">↗</em></a></li>
+          <li><a class="more-row" href="https://github.com/shkrelinuri/geo-practice-tool" target="_blank" rel="noopener"><b>Geo Practice Tool</b><span>Trains you to work out where a photo was taken.</span><i class="mono">PYTHON · JAVASCRIPT</i><em aria-hidden="true">↗</em></a></li>
+          <li><a class="more-row" href="https://github.com/shkrelinuri/aifinder" target="_blank" rel="noopener"><b>AI Finder</b><span>Searchable directory of more than 50 AI tools.</span><i class="mono">JAVASCRIPT</i><em aria-hidden="true">↗</em></a></li>
+          <li><a class="more-row" href="https://github.com/shkrelinuri/inventory" target="_blank" rel="noopener"><b>Inventory Manager</b><span>Tracks materials by category, in English and Italian.</span><i class="mono">JAVASCRIPT</i><em aria-hidden="true">↗</em></a></li>
+          </ul>
+        </div>
       </section>
 
       <section class="services section-wrap" id="services" aria-labelledby="services-title">
@@ -236,9 +268,9 @@
           <p class="section-note">Technologies used across the projects above, grouped by the part they play.</p>
         </div>
         <div class="stack-list">
-          <article class="stack-row"><span class="stack-layer mono">01 / PRODUCT</span><div class="stack-detail"><h3>Interfaces &amp; web apps</h3><div class="tag-row"><span>REACT</span><span>NEXT.JS</span><span>VITE</span><span>HTML / CSS</span></div></div></article>
+          <article class="stack-row"><span class="stack-layer mono">01 / PRODUCT</span><div class="stack-detail"><h3>Interfaces &amp; web apps</h3><div class="tag-row"><span>REACT</span><span>NEXT.JS</span><span>TYPESCRIPT</span><span>TAILWIND CSS</span><span>VITE</span><span>HTML / CSS</span></div></div></article>
           <article class="stack-row"><span class="stack-layer mono">02 / APPLICATION</span><div class="stack-detail"><h3>Backend &amp; realtime</h3><div class="tag-row"><span>NODE.JS</span><span>EXPRESS</span><span>REST APIS</span><span>SOCKET.IO</span></div></div></article>
-          <article class="stack-row"><span class="stack-layer mono">03 / DATA</span><div class="stack-detail"><h3>Storage &amp; integrations</h3><div class="tag-row"><span>SUPABASE</span><span>POSTGRESQL</span><span>REDIS</span><span>STRIPE</span></div></div></article>
+          <article class="stack-row"><span class="stack-layer mono">03 / DATA</span><div class="stack-detail"><h3>Storage &amp; integrations</h3><div class="tag-row"><span>MONGODB</span><span>SUPABASE</span><span>POSTGRESQL</span><span>REDIS</span><span>STRIPE</span></div></div></article>
           <article class="stack-row"><span class="stack-layer mono">04 / MOBILE &amp; PLAY</span><div class="stack-detail"><h3>Cross-platform &amp; interactive</h3><div class="tag-row"><span>CAPACITOR</span><span>FLUTTER · IN PROGRESS</span><span>CHESS.JS</span><span>STOCKFISH</span></div></div></article>
         </div>
       </section>
@@ -314,7 +346,7 @@
         </div>
         <div class="gallery-thumbnails" id="dialog-thumbs"></div>
       </div>
-      <p class="eyebrow mono" id="dialog-type"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-tags" id="dialog-tags"></div><a class="dialog-source" id="dialog-source" href="https://github.com/shkrelinuri" target="_blank" rel="noopener">View the code on GitHub <span aria-hidden="true">↗</span></a><a class="dialog-cta" href="#contact">Discuss a similar project <span>↗</span></a>
+      <p class="eyebrow mono" id="dialog-type"></p><h2 id="dialog-title"></h2><p id="dialog-description"></p><div class="dialog-tags" id="dialog-tags"></div><div class="dialog-links"><a class="dialog-source" id="dialog-live" href="#work" target="_blank" rel="noopener"></a><a class="dialog-source" id="dialog-source" href="https://github.com/shkrelinuri" target="_blank" rel="noopener">View code <span aria-hidden="true">↗</span></a></div><a class="dialog-cta" href="#contact">Discuss a similar project <span>↗</span></a>
     </dialog>
   </body>
 </html>

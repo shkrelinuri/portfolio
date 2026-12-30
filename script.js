@@ -41,18 +41,19 @@ const projectDetails = {
   face: {
     type: "COMPUTER VISION · RUNS IN THE BROWSER",
     title: "FaceScore",
-    description: "Takes 78 measurements of a face and skull from one front and one side photo, compares 53 of them with published studies and explains every number. Photos are analysed on the person's own device. The app corrects a tilted head and the stretch of a close selfie, and says openly which values it can't score. Signed-in people can save full reports in a private account.",
+    description: "Takes 98 measurements of a face and skull from one front and one side photo, compares them with the averages of real faces and explains every number. Photos are analysed on the person's own device. The app corrects a tilted head and the stretch of a close selfie, and says openly which values it can't score. Signed-in people can save full reports in a private account.",
     tags: ["REACT", "TYPESCRIPT", "MEDIAPIPE"],
     images: [
       "projects/facescore/1.webp",
       "projects/facescore/2.webp",
-      "projects/facescore/3.webp"
+      "projects/facescore/3.webp",
+      "projects/facescore/4.webp"
     ],
   },
   endgame: {
     type: "MULTIPLAYER GAME · CROSS-PLATFORM",
     title: "Endgame Chess",
-    description: "Play chess against Stockfish at three strengths, or against a live opponent. In online games the server checks every move and runs both clocks, so a changed browser can't cheat. The engine runs in a background thread, and the same code builds for the web, iOS and Android.",
+    description: "Play chess against Stockfish at three strengths, or against a live opponent. In online games the server checks every move and runs both clocks, so a changed browser can't cheat. The engine runs in a background thread, and the same code builds for the web, iOS and Android. The live demo is against the computer only, because online play needs the server.",
     tags: ["NEXT.JS", "SOCKET.IO", "STOCKFISH 19"],
     images: [
       "projects/chess-game/1.webp",
@@ -73,12 +74,40 @@ const projectDetails = {
       "projects/proxy-provider/4.webp"
     ],
   },
-  murlan: {
-    type: "IN PROGRESS · MULTIPLAYER CARD GAME",
-    title: "Murlan Pro",
-    description: "The Albanian card game Murlan as an online multiplayer game, at an early stage. There is a Flutter app shell and a Node.js server with Socket.IO, where the server is meant to check every move.",
-    tags: ["FLUTTER", "NODE.JS", "SOCKET.IO"],
-    images: [],
+  blerdent: {
+    type: "CONCEPT SITE · DENTAL CLINIC",
+    title: "Blerdent",
+    description: "A concept website for a dental clinic in Lezhë that explains treatments instead of just listing them. Twelve services are linked to an animated tooth: the filling goes in, the braces straighten the teeth, the implant replaces the root. The booking form writes the WhatsApp message, and the open or closed status always follows Albanian time. Albanian, Italian and English.",
+    tags: ["HTML / CSS", "JAVASCRIPT", "SVG"],
+    images: ["projects/blerdent/1.webp", "projects/blerdent/2.webp", "projects/blerdent/3.webp"],
+  },
+  atomic: {
+    type: "AGENCY SITE · LIVE",
+    title: "Atomic Marketing",
+    description: "The website of our small web design agency in Albania. It has a project gallery, clear pricing, a contact form that sends email, and light and dark themes. English, Albanian and Italian.",
+    tags: ["REACT", "VITE", "TAILWIND CSS", "FRAMER MOTION"],
+    images: ["projects/atomic-marketing/1.webp", "projects/atomic-marketing/2.webp", "projects/atomic-marketing/3.webp", "projects/atomic-marketing/4.webp"],
+  },
+  dental: {
+    type: "WEBSITE TEMPLATE · DENTAL",
+    title: "Dental Clinic Template",
+    description: "A complete website template for dental clinics, with pages for services, team, reviews, pricing and patient information. Visitors can search across services and pages. The clinic, prices and reviews in it are sample content. English, Italian and Albanian.",
+    tags: ["HTML / CSS", "JAVASCRIPT"],
+    images: ["projects/dental-template/1.webp", "projects/dental-template/2.webp", "projects/dental-template/3.webp"],
+  },
+  jarvis: {
+    type: "AI ASSISTANT · RUNS ON YOUR LAPTOP",
+    title: "Jarvis",
+    description: "A desktop assistant that runs an open language model on your own laptop through Ollama, so the chat stays private and needs no API key. It opens Windows apps by text or voice, but only from a short approved list, and it can never run commands of its own. Claude can be switched on as an optional model.",
+    tags: ["NODE.JS", "EXPRESS", "OLLAMA"],
+    images: ["projects/jarvis/1.webp"],
+  },
+  purity: {
+    type: "WEB APP · INSTALLS ON A PHONE",
+    title: "Purity",
+    description: "A private web app that helps Muslims leave a bad habit behind, one day at a time. It has a streak, a daily check-in, a progress page and a Quran reader with translations and audio. It works without an account and saves progress in the browser. Scheduled notifications are not finished yet.",
+    tags: ["NEXT.JS", "TYPESCRIPT", "SUPABASE"],
+    images: ["projects/purity/1.webp", "projects/purity/2.webp"],
   },
 };
 
@@ -146,42 +175,58 @@ window.addEventListener("keydown", (event) => {
   }
 });
 
+const dialogLive = document.querySelector("#dialog-live");
+const dialogSource = document.querySelector("#dialog-source");
+
+function openProject(card, startIndex = 0) {
+  const project = projectDetails[card.dataset.project];
+  dialogType.textContent = project.type;
+  dialogTitle.textContent = project.title;
+  dialogDescription.textContent = project.description;
+
+  const live = card.querySelector(".is-live");
+  dialogLive.hidden = !live;
+  if (live) {
+    dialogLive.href = live.href;
+    dialogLive.textContent = live.textContent;
+  }
+  dialogSource.href = card.querySelector(".is-code").href;
+
+  dialogTags.replaceChildren(...project.tags.map((tag) => {
+    const chip = document.createElement("span");
+    chip.textContent = tag;
+    return chip;
+  }));
+
+  currentGalleryImages = project.images || [];
+  currentGalleryIndex = startIndex;
+  dialogThumbs.replaceChildren(...currentGalleryImages.map((imgSrc, index) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "gallery-thumb-btn";
+    btn.setAttribute("aria-label", `View screenshot ${index + 1}`);
+    const thumb = document.createElement("img");
+    thumb.src = imgSrc;
+    thumb.alt = "";
+    btn.appendChild(thumb);
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      currentGalleryIndex = index;
+      updateGalleryView();
+    });
+    return btn;
+  }));
+
+  updateGalleryView();
+  dialog.showModal();
+  dialog.scrollTop = 0;
+  document.body.classList.add("dialog-open");
+}
+
 document.querySelectorAll("[data-project]").forEach((card) => {
-  card.querySelector(".project-open").addEventListener("click", () => {
-    const project = projectDetails[card.dataset.project];
-    dialogType.textContent = project.type;
-    dialogTitle.textContent = project.title;
-    dialogDescription.textContent = project.description;
-    document.querySelector("#dialog-source").href = card.querySelector(".project-source").href;
-    dialogTags.replaceChildren(...project.tags.map((tag) => {
-      const chip = document.createElement("span");
-      chip.textContent = tag;
-      return chip;
-    }));
-
-    currentGalleryImages = project.images || [];
-    currentGalleryIndex = 0;
-
-    dialogThumbs.replaceChildren(...currentGalleryImages.map((imgSrc, index) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "gallery-thumb-btn" + (index === 0 ? " is-active" : "");
-      btn.setAttribute("aria-label", `View screenshot ${index + 1}`);
-      const thumb = document.createElement("img");
-      thumb.src = imgSrc;
-      thumb.alt = "";
-      btn.appendChild(thumb);
-      btn.addEventListener("click", (e) => {
-        e.stopPropagation();
-        currentGalleryIndex = index;
-        updateGalleryView();
-      });
-      return btn;
-    }));
-
-    updateGalleryView();
-    dialog.showModal();
-    document.body.classList.add("dialog-open");
+  card.querySelector(".project-open").addEventListener("click", () => openProject(card));
+  card.querySelectorAll(".feature-thumb").forEach((thumb) => {
+    thumb.addEventListener("click", () => openProject(card, Number(thumb.dataset.image)));
   });
 });
 
@@ -309,7 +354,7 @@ footerEmail.href = `mailto:${CONTACT_EMAIL}`;
 footerEmail.textContent = CONTACT_EMAIL;
 footerEmail.setAttribute("aria-label", "Email Nuri Shkreli");
 
-const revealTargets = document.querySelectorAll(".section-heading, .project-card, .service-row, .stack-heading, .stack-row, .about-content, .contact-grid");
+const revealTargets = document.querySelectorAll(".section-heading, .work-group, .feature-card, .more-list, .project-card, .service-row, .stack-heading, .stack-row, .about-content, .contact-grid");
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   revealTargets.forEach((target) => target.classList.add("reveal"));
   
