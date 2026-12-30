@@ -9,7 +9,7 @@ Personal website of Nuri Shkreli, backend and web developer in Tirana, Albania.
 - [Online Store](https://github.com/shkrelinuri/Online-store)
 - [Resume Score](https://github.com/shkrelinuri/resume-score-app)
 - [Chess Talent Estimator](https://github.com/shkrelinuri/chess-talent-estimator)
-- [FaceScore](https://github.com/shkrelinuri/face-analysis)
+- [FaceScore](https://shkrelinuri.github.io/facescore/)
 - [Endgame Chess](https://github.com/shkrelinuri/Chess-game)
 - [Proxy Provider](https://github.com/shkrelinuri/proxy-provider)
 - [Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)
