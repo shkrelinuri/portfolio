@@ -74,13 +74,6 @@ const projectDetails = {
       "projects/proxy-provider/4.webp"
     ],
   },
-  blerdent: {
-    type: "CONCEPT SITE · DENTAL CLINIC",
-    title: "Blerdent",
-    description: "A concept website for a dental clinic in Lezhë that explains treatments instead of just listing them. Twelve services are linked to an animated tooth: the filling goes in, the braces straighten the teeth, the implant replaces the root. The booking form writes the WhatsApp message, and the open or closed status always follows Albanian time. Albanian, Italian and English.",
-    tags: ["HTML / CSS", "JAVASCRIPT", "SVG"],
-    images: ["projects/blerdent/1.webp", "projects/blerdent/2.webp", "projects/blerdent/3.webp"],
-  },
   atomic: {
     type: "AGENCY SITE · LIVE",
     title: "Atomic Marketing",
@@ -101,6 +94,13 @@ const projectDetails = {
     description: "A desktop assistant that runs an open language model on your own laptop through Ollama, so the chat stays private and needs no API key. It opens Windows apps by text or voice, but only from a short approved list, and it can never run commands of its own. Claude can be switched on as an optional model.",
     tags: ["NODE.JS", "EXPRESS", "OLLAMA"],
     images: ["projects/jarvis/1.webp"],
+  },
+  aifinder: {
+    type: "WEB DIRECTORY · AI TOOLS",
+    title: "AI Finder",
+    description: "A searchable directory of more than 50 AI tools for writing, images, video, audio, research and business. Search works instantly by name or description, and every tool has a short description and a link. Built with plain HTML, CSS and JavaScript, with no frameworks.",
+    tags: ["HTML / CSS", "JAVASCRIPT"],
+    images: ["projects/aifinder/1.webp"],
   },
   purity: {
     type: "WEB APP · INSTALLS ON A PHONE",
