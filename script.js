@@ -95,13 +95,6 @@ const projectDetails = {
     tags: ["NODE.JS", "EXPRESS", "OLLAMA"],
     images: ["projects/jarvis/1.webp"],
   },
-  aifinder: {
-    type: "WEB DIRECTORY · AI TOOLS",
-    title: "AI Finder",
-    description: "A searchable directory of more than 50 AI tools for writing, images, video, audio, research and business. Search works instantly by name or description, and every tool has a short description and a link. Built with plain HTML, CSS and JavaScript, with no frameworks.",
-    tags: ["HTML / CSS", "JAVASCRIPT"],
-    images: ["projects/aifinder/1.webp"],
-  },
   purity: {
     type: "WEB APP · INSTALLS ON A PHONE",
     title: "Purity",
