@@ -74,6 +74,20 @@ const projectDetails = {
       "projects/proxy-provider/4.webp"
     ],
   },
+  aifinder: {
+    type: "SEARCH TOOL · RUNS IN THE BROWSER",
+    title: "AI Finder",
+    description: "Type what you want to do, such as a video with a voiceover and music for under $30. The app works out the tasks, the budget and the conditions, ranks 55 tools and suggests a set that covers everything. It also finds replacements, compares tools side by side and shares a search with a link. There is no AI or server behind it, only a matching engine tested on real sentences.",
+    tags: ["JAVASCRIPT", "NODE TESTS"],
+    images: ["projects/aifinder/1.webp", "projects/aifinder/2.webp", "projects/aifinder/3.webp"],
+  },
+  inventory: {
+    type: "BUSINESS TOOL · RUNS IN THE BROWSER",
+    title: "Inventory Manager",
+    description: "A stock list for a shop, a workshop or a building site. Add stock or take it out with a note, see the history of every item, and get a warning when something is running low. It imports and exports CSV files, deleting can be undone, and stock can never go below zero. English, Italian and Albanian.",
+    tags: ["JAVASCRIPT", "CSV", "NODE TESTS"],
+    images: ["projects/inventory/1.webp", "projects/inventory/2.webp", "projects/inventory/3.webp"],
+  },
   atomic: {
     type: "AGENCY SITE · LIVE",
     title: "Atomic Marketing",

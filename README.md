@@ -9,6 +9,8 @@ Personal website of Nuri Shkreli, backend and web developer in Tirana, Albania.
 - [FaceScore](https://github.com/shkrelinuri/face-analysis)
 - [Online Store](https://github.com/shkrelinuri/Online-store)
 - [Endgame Chess](https://github.com/shkrelinuri/Chess-game)
+- [AI Finder](https://github.com/shkrelinuri/aifinder)
+- [Inventory Manager](https://github.com/shkrelinuri/inventory)
 - [Resume Score](https://github.com/shkrelinuri/resume-score-app)
 - [Atomic Marketing](https://github.com/shkrelinuri/atomic-marketing)
 - [Dental Clinic Template](https://github.com/shkrelinuri/dental-clinic-presentation)
@@ -24,8 +26,6 @@ Side projects:
 - [Murlan Pro](https://github.com/shkrelinuri/murlan-pro-max)
 - [Lotus Fitness Gym](https://github.com/shkrelinuri/profitness-app)
 - [Geo Practice Tool](https://github.com/shkrelinuri/geo-practice-tool)
-- [Inventory Manager](https://github.com/shkrelinuri/inventory)
-- [AI Finder](https://github.com/shkrelinuri/aifinder)
 
 ## Built with
 
