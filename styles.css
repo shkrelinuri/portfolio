@@ -339,7 +339,7 @@ html { scroll-padding-top: 90px; }
 .more-row span { color: #a5a69d; font-size: 14px; line-height: 1.55; }
 .more-row i { color: #97998f; font-style: normal; font-size: 11px; }
 .more-row em { color: var(--acid); font-style: normal; }
-.work-block:last-child .work-group { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
+.work-group:has(+ .more-list) { border-bottom: 1px solid var(--line); padding-bottom: 18px; }
 .project-open:focus-visible, .feature-thumb:focus-visible, .project-source:focus-visible, .more-row:focus-visible, .button-main:focus-visible, .button-ghost:focus-visible { outline: 2px solid var(--acid); outline-offset: 4px; }
 
 /* Hero buttons */
