@@ -24,8 +24,8 @@ Personal website of Nuri Shkreli, backend and web developer in Tirana, Albania.
 
 Side projects:
 
-- [Blerdent](https://github.com/shkrelinuri/blerdent-website)
-- [Beauty Krijimi](https://github.com/shkrelinuri/beauty-krijimi)
+- Blerdent (concept, private code)
+- Beauty Krijimi (concept, private code)
 
 ## Built with
 
