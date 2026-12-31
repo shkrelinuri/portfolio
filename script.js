@@ -62,6 +62,13 @@ const projectDetails = {
       "projects/chess-game/4.webp"
     ],
   },
+  murlan: {
+    type: "CARD GAME · RUNS IN THE BROWSER",
+    title: "Murlan",
+    description: "The Albanian card game with its full rules, in Albanian and English. The hard computer player deals the cards it can't see at random many times, plays each deal to the end and keeps the best move. Over 300 hands it averaged 1.94 points against medium players, where an equal player gets 1.5. The rules are covered by tests, including 60 whole matches. Online rooms are in progress, with a server that checks every move.",
+    tags: ["JAVASCRIPT", "GAME AI", "NODE TESTS", "SOCKET.IO"],
+    images: ["projects/murlan/1.webp", "projects/murlan/2.webp", "projects/murlan/3.webp"],
+  },
   proxy: {
     type: "FULL STACK PLATFORM · INFRASTRUCTURE",
     title: "Proxy Provider Platform",
