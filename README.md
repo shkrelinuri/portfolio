@@ -15,6 +15,7 @@ Personal website of Nuri Shkreli, backend and web developer in Tirana, Albania.
 - [Atomic Marketing](https://github.com/shkrelinuri/atomic-marketing)
 - [Dental Clinic Template](https://github.com/shkrelinuri/dental-clinic-presentation)
 - [Gym App](https://github.com/shkrelinuri/profitness-app)
+- [Geo Practice](https://github.com/shkrelinuri/geo-practice-tool)
 - [Murlan](https://github.com/shkrelinuri/murlan-pro-max)
 - [Proxy Provider](https://github.com/shkrelinuri/proxy-provider)
 - [Jarvis](https://github.com/shkrelinuri/Jarvis)
@@ -25,7 +26,6 @@ Side projects:
 
 - [Blerdent](https://github.com/shkrelinuri/blerdent-website)
 - [Beauty Krijimi](https://github.com/shkrelinuri/beauty-krijimi)
-- [Geo Practice Tool](https://github.com/shkrelinuri/geo-practice-tool)
 
 ## Built with
 

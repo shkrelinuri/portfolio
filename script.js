@@ -95,6 +95,13 @@ const projectDetails = {
     tags: ["NEXT.JS", "TYPESCRIPT", "PWA", "VITEST"],
     images: ["projects/gym/1.webp", "projects/gym/2.webp", "projects/gym/3.webp", "projects/gym/4.webp"],
   },
+  geo: {
+    type: "MAP GAME · RUNS IN THE BROWSER",
+    title: "Geo Practice",
+    description: "Look at a real photo, put a pin on a map without names and get points for how close you are. Then the game explains the clues, from number plates to the letters on a sign. There is a daily game that is the same for everyone, and the places you missed come back. It can also read the location inside your own photos, without uploading them.",
+    tags: ["JAVASCRIPT", "LEAFLET", "NODE TESTS"],
+    images: ["projects/geo/1.webp", "projects/geo/2.webp", "projects/geo/3.webp"],
+  },
   inventory: {
     type: "BUSINESS TOOL · RUNS IN THE BROWSER",
     title: "Inventory Manager",
