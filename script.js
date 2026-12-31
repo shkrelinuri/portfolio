@@ -88,6 +88,13 @@ const projectDetails = {
     tags: ["JAVASCRIPT", "NODE TESTS"],
     images: ["projects/aifinder/1.webp", "projects/aifinder/2.webp", "projects/aifinder/3.webp"],
   },
+  gym: {
+    type: "WEB APP · FOR GYMS",
+    title: "Gym App",
+    description: "A web app for a gym, with a side for members and a side for the front desk. Members choose a plan, book classes, join a waiting list when a class is full and get a card with a QR code. The desk checks people in, sees late payments and runs the class lists. When someone is taken off a full class, the person waiting gets the place. The gym is invented and the demo saves everything in the browser.",
+    tags: ["NEXT.JS", "TYPESCRIPT", "PWA", "VITEST"],
+    images: ["projects/gym/1.webp", "projects/gym/2.webp", "projects/gym/3.webp", "projects/gym/4.webp"],
+  },
   inventory: {
     type: "BUSINESS TOOL · RUNS IN THE BROWSER",
     title: "Inventory Manager",
